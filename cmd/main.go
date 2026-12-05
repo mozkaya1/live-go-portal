@@ -167,7 +167,7 @@ func main() {
 			dolarChangeClass := getChangeClass(primeCurrency.PrimeAssets["Dolar"].Change)
 			euroChangeClass := getChangeClass(primeCurrency.PrimeAssets["Euro"].Change)
 			goldChangeClass := getChangeClass(primeCurrency.PrimeAssets["ONS Altın"].Change)
-			euroDolarChangeClass := getChangeClass(primeCurrency.PrimeAssets["Euro Dolar"].Change)
+			euroDolarChangeClass := getChangeClass(primeCurrency.Others["EUR/USD"].Change)
 
 			// Crypto-Weather CSS change
 			btcChangeClass := getChangeClass(coin.Crypto.Asset["BTCUSDT"].PriceChangePercent)
@@ -220,7 +220,7 @@ func main() {
       <div hx-swap-oob="outerHTML:#gold-change" class="crypto-change ` + goldChangeClass + `">` + primeCurrency.PrimeAssets["ONS Altın"].Change + `</div>
       
       <div hx-swap-oob="innerHTML:#euro-dolar-price"> ` + primeCurrency.PrimeAssets["Euro Dolar"].Price + `</div>
-      <div hx-swap-oob="outerHTML:#euro-dolar-change" class="crypto-change ` + euroDolarChangeClass + `">` + primeCurrency.PrimeAssets["Euro Dolar"].Change + `</div>
+      <div hx-swap-oob="outerHTML:#euro-dolar-change" class="crypto-change ` + euroDolarChangeClass + `">` + primeCurrency.Others["EUR/USD"].Change + `</div>
 
 
       <div hx-swap-oob="innerHTML:#btc-price"> ` + strings.TrimRight(coin.Crypto.Asset["BTCUSDT"].LastPrice, "0") + `</div>
