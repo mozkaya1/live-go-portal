@@ -219,7 +219,7 @@ func main() {
       <div hx-swap-oob="innerHTML:#gold-price"> ` + primeCurrency.PrimeAssets["ONS Altın"].Price + `</div>
       <div hx-swap-oob="outerHTML:#gold-change" class="crypto-change ` + goldChangeClass + `">` + primeCurrency.PrimeAssets["ONS Altın"].Change + `</div>
       
-      <div hx-swap-oob="innerHTML:#euro-dolar-price"> ` + primeCurrency.PrimeAssets["EUR/USD"].Price + `</div>
+      <div hx-swap-oob="innerHTML:#euro-dolar-price"> ` + primeCurrency.Others["EUR/USD"].Price + `</div>
       <div hx-swap-oob="outerHTML:#euro-dolar-change" class="crypto-change ` + euroDolarChangeClass + `">` + primeCurrency.Others["EUR/USD"].Change + `</div>
 
 
